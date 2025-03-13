@@ -1,2 +1,3 @@
-# mceq-examples
-Usage scenarios for MCEq
+# Examples for how to use MCEq
+
+
